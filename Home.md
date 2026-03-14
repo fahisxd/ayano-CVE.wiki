@@ -1,4 +1,4 @@
-### # # Welcome to the ayano-CVE wiki!
+###  Welcome to the ayano-CVE wiki!
 
 # here's my future project plan,
 
